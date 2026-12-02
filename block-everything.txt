@@ -43,14 +43,11 @@ ally.com##[aria-label="Message from Ally"]
 ally.com###alert_banner
 amazon.com##.a-declarative:has(.sc-climate-pledge-friendly-badge)
 amazon.com##.a-section.sc-sss-box:has-text(You are getting FREE Same)
-amazon.com##.aok-inline-block:has-text(List)
-amazon.com##.aok-inline-block:has-text(Typical)
 amazon.com##.apex-coupon-tile-container
 amazon.com##.basisPrice:upward(2)
 amazon.com##.cart-mario-regular-message:has-text(Exclusive Prime price)
 amazon.com##.celwidget:has-text(You saved)
 amazon.com##.itemPriceDrop
-amazon.com##.prime-ad-banner-content
 amazon.com##.prime-ad-banner-content, [cel_widget_id="typ-prominentUpsellSlot-prime"]
 amazon.com##.savingPriceOverride
 amazon.com##.sc-product-scarcity, .sc-product-availability, #availability
