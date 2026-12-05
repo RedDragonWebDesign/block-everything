@@ -285,6 +285,7 @@ github.com##[aria-label="Filter by review: Changes requested"] span:style(color:
 github.com##[class*="StickyPullRequestHeader-module__prHeader__"]
 github.com##[data-testid="copilot-popover-button"]
 github.com##[data-testid="issue-metadata-sticky"]:style(position: static !important;)
+github.com##[id^="permission-select-user-"] > .Overlay-footer, #custom-roles
 github.com###repos-sticky-header:style(position: static !important;)
 github.com###sticky-header-backdrop:style(position: static !important;)
 github.com##h2:has-text(Repository files navigation):upward(1):style(position: static !important;)
