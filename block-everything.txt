@@ -510,10 +510,27 @@ quarry.wmflabs.org##.navbar:style(position: static !important;)
 quora.com##.q-box.qu-zIndex--inline_overlay:has-text(Upgrade to Quora+)
 quora.com##[class^="CssComponent-sc-"]:has-text(Related Questions)
 quora.com##[class^="CssComponent-sc-"]:has-text(Sponsored by)
+ralphs.com##.CardTemplate-Carousel-savingsCTA
+ralphs.com##.CardTemplate-Default-savingsCTA, .citrus-Price--original-price
+ralphs.com##.citrus-Price--promotional .citrus-Price--current-price:style(background-color: unset !important;)
 ralphs.com##.dpr.WithAmpDataInnerContainer
+ralphs.com##.HorizontalFilterBar > .page-navs.fixed:style(position: static !important; width: auto !important; box-shadow: none !important;)
+ralphs.com##.HorizontalFilterBar > div[style^="height"]:not([class])
+ralphs.com##.ProductDetails-TOA-container
 ralphs.com##.SavingsZone--Card-Default
+ralphs.com##.StickyAddToCart-wrapper
+ralphs.com##[aria-label="Start Your Free Boost Trial Now"]
+ralphs.com##[data-testid="EmptyOffersAccentIconRewards"]:upward(2)
 ralphs.com##[data-testid="GlobalMessageWrapper"]
+ralphs.com##[data-testid="monetization/cart-page-toa"]
+ralphs.com##[data-testid="monetization/search-page-top"]
+ralphs.com##[data-testid="NonProductCard"]:has([data-testid="monetization/search-skyscraper-top"]):upward(1)
+ralphs.com##[data-testid="placed-component-wrapper"]:has([data-testid="video-carousel"], [data-testid="videoAdContainer"])
+ralphs.com##[data-testid="pr/rewards-mastercard/embed-espot-in-cart"], [data-testid="cart-coupon-summary-button"], [data-testid="portable-points-redemption-button"]
+ralphs.com##[data-testid="savings-center-pdp"]
 ralphs.com##[src*="monetization"]
+ralphs.com###site-layout-floating-action-button-container
+ralphs.com##img[src="/content/v2/binary/image/revisedcard.png"]
 reddit.com##.arrow.down:style(display: block !important; visibility: visible !important;)
 reddit.com##.comment:has(.moderator):has-text(AutoModerator)
 reddit.com##.pinned-controls
